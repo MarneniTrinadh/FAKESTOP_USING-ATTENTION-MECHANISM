@@ -1,0 +1,7 @@
+Collecting opencv-python
+  Downloading opencv_python-5.0.0.93-cp37-abi3-win_amd64.whl.metadata (20 kB)
+Requirement already satisfied: numpy>=2 in .\.venv\Lib\site-packages (from opencv-python) (2.5.1)
+Downloading opencv_python-5.0.0.93-cp37-abi3-win_amd64.whl (44.0 MB)
+   ---------------------------------------- 44.0/44.0 MB 4.0 MB/s  0:00:11
+Installing collected packages: opencv-python
+Successfully installed opencv-python-5.0.0.93

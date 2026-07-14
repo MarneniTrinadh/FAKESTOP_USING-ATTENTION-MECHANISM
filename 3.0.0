@@ -1,0 +1,2 @@
+Requirement already satisfied: werkzeug in .\.venv\Lib\site-packages (3.1.8)
+Requirement already satisfied: markupsafe>=2.1.1 in .\.venv\Lib\site-packages (from werkzeug) (3.0.3)

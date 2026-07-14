@@ -1,0 +1,26 @@
+Collecting scikit-image
+  Downloading scikit_image-0.26.0-cp313-cp313-win_amd64.whl.metadata (15 kB)
+Requirement already satisfied: numpy>=1.24 in .\.venv\Lib\site-packages (from scikit-image) (2.5.1)
+Collecting scipy>=1.11.4 (from scikit-image)
+  Downloading scipy-1.18.0-cp313-cp313-win_amd64.whl.metadata (61 kB)
+Requirement already satisfied: networkx>=3.0 in .\.venv\Lib\site-packages (from scikit-image) (3.6.1)
+Requirement already satisfied: pillow>=10.1 in .\.venv\Lib\site-packages (from scikit-image) (12.3.0)
+Collecting imageio!=2.35.0,>=2.33 (from scikit-image)
+  Downloading imageio-2.37.3-py3-none-any.whl.metadata (9.7 kB)
+Collecting tifffile>=2022.8.12 (from scikit-image)
+  Downloading tifffile-2026.6.1-py3-none-any.whl.metadata (33 kB)
+Collecting packaging>=21 (from scikit-image)
+  Using cached packaging-26.2-py3-none-any.whl.metadata (3.5 kB)
+Collecting lazy-loader>=0.4 (from scikit-image)
+  Using cached lazy_loader-0.5-py3-none-any.whl.metadata (5.9 kB)
+Downloading scikit_image-0.26.0-cp313-cp313-win_amd64.whl (11.9 MB)
+   ---------------------------------------- 11.9/11.9 MB 3.9 MB/s  0:00:03
+Downloading imageio-2.37.3-py3-none-any.whl (317 kB)
+Using cached lazy_loader-0.5-py3-none-any.whl (8.0 kB)
+Using cached packaging-26.2-py3-none-any.whl (100 kB)
+Downloading scipy-1.18.0-cp313-cp313-win_amd64.whl (36.6 MB)
+   ---------------------------------------- 36.6/36.6 MB 3.3 MB/s  0:00:11
+Downloading tifffile-2026.6.1-py3-none-any.whl (267 kB)
+Installing collected packages: tifffile, scipy, packaging, imageio, lazy-loader, scikit-image
+
+Successfully installed imageio-2.37.3 lazy-loader-0.5 packaging-26.2 scikit-image-0.26.0 scipy-1.18.0 tifffile-2026.6.1
